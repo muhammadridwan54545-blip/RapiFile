@@ -1,0 +1,27 @@
+# RapiFile — jangan sampai data pribadi ke-commit.
+# rapifile.db berisi puluhan ribu path file pribadi.
+
+# Database SQLite (dibuat otomatis saat server jalan) + semua variannya
+*.db*
+*.bak*
+
+# Backup folder & file backup ber-tanggal
+server-backup-*/
+*.bak-*
+
+# Log server
+server.log
+server-err.log
+*.log
+
+# Dependencies & build output
+node_modules/
+dist/
+build/
+
+# Environment & OS
+.env
+.env.*
+!.env.example
+Thumbs.db
+Desktop.ini
